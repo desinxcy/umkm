@@ -1,0 +1,386 @@
+/* src/styles/ManageProduct.css */
+.mp-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #f8fafc;
+}
+
+.mp-main {
+  flex: 1;
+  padding: 3rem 1rem;
+}
+
+.mp-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+  min-height: 500px;
+  border: 1px solid var(--border);
+}
+
+.mp-content-wrapper {
+  padding: 2.5rem 3rem;
+}
+
+.mp-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  font-size: 0.95rem;
+}
+
+.mp-header {
+  margin-bottom: 2rem;
+}
+
+.mp-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+}
+
+.mp-subtitle {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  margin-top: 0.5rem;
+}
+
+/* Form Styles for Add/Edit */
+.mp-form-box {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+.mp-form-group {
+  margin-bottom: 1.5rem;
+}
+
+.mp-form-row {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.mp-form-row .mp-form-group {
+  flex: 1;
+  margin-bottom: 0;
+}
+
+.mp-form-label {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.6rem;
+}
+
+.mp-input, .mp-select {
+  width: 100%;
+  padding: 0.8rem 1.2rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s, background-color 0.2s;
+  background-color: var(--bg);
+}
+
+.mp-input:focus, .mp-select:focus {
+  border-color: var(--primary);
+  background-color: #ffffff;
+}
+
+.mp-upload-box {
+  border: 2px dashed var(--border);
+  border-radius: var(--radius);
+  padding: 3rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  background-color: #ffffff;
+  min-height: 200px;
+}
+
+.mp-upload-box:hover {
+  border-color: var(--primary);
+  background-color: rgba(37, 99, 235, 0.02);
+}
+
+.mp-upload-box svg {
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+.mp-upload-text {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.25rem;
+}
+
+.mp-upload-text span {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.mp-upload-subtext {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.mp-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border);
+}
+
+.mp-btn-cancel {
+  padding: 0.8rem 1.5rem;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text-primary);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 0.95rem;
+}
+
+.mp-btn-cancel:hover {
+  background: var(--bg);
+}
+
+.mp-btn-save {
+  padding: 0.8rem 1.75rem;
+  background: var(--primary);
+  border: none;
+  border-radius: var(--radius);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-size: 0.95rem;
+}
+
+.mp-btn-save:hover {
+  background: var(--primary-dark);
+}
+
+/* Layout for Kelola (List View) */
+.mp-split-view {
+  display: flex;
+  gap: 3.5rem;
+}
+
+.mp-col-left {
+  flex: 1.6;
+}
+
+.mp-col-right {
+  flex: 1;
+}
+
+.mp-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.mp-section-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.mp-btn-add {
+  padding: 0.6rem 1.25rem;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: var(--radius);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.mp-btn-add.outline {
+  background: rgba(37, 99, 235, 0.1);
+  color: var(--primary);
+}
+
+.mp-list-group {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.mp-list-item {
+  display: flex;
+  align-items: center;
+  padding: 1.2rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: #fff;
+  transition: box-shadow 0.2s;
+}
+
+.mp-list-item:hover {
+  box-shadow: var(--shadow-sm);
+  border-color: var(--primary-light);
+}
+
+.mp-item-img {
+  width: 64px;
+  height: 64px;
+  border-radius: 8px;
+  object-fit: cover;
+  margin-right: 1.25rem;
+  background: var(--bg);
+  border: 1px solid var(--border);
+}
+
+.mp-item-info {
+  flex: 1;
+}
+
+.mp-item-title {
+  font-weight: 700;
+  color: var(--text-primary);
+  font-size: 1.05rem;
+  margin-bottom: 0.25rem;
+}
+
+.mp-item-cat {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.15rem;
+}
+
+.mp-item-price {
+  font-weight: 600;
+  color: var(--primary);
+  font-size: 0.95rem;
+}
+
+.mp-item-actions {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.mp-action-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--text-secondary);
+  transition: all 0.2s;
+}
+
+.mp-action-btn:hover {
+  background: var(--bg);
+}
+
+.mp-action-btn.edit:hover {
+  color: var(--primary);
+  border-color: var(--primary);
+}
+
+.mp-action-btn.delete {
+  color: #ef4444;
+}
+
+.mp-action-btn.delete:hover {
+  background: #fef2f2;
+  border-color: #fca5a5;
+}
+
+.mp-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+
+.mp-gallery-item {
+  aspect-ratio: 1;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--bg);
+  border: 1px solid var(--border);
+}
+
+.mp-gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mp-gallery-upload {
+  border: 2px dashed var(--border);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  cursor: pointer;
+  transition: border-color 0.2s;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.mp-gallery-upload:hover {
+  border-color: var(--primary);
+}
+
+.mp-gallery-upload svg {
+  color: var(--text-muted);
+  margin-bottom: 0.75rem;
+}
+
+.mp-gallery-upload span {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+@media(max-width: 900px) {
+  .mp-split-view {
+    flex-direction: column;
+  }
+}
+@media(max-width: 600px) {
+  .mp-form-row {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  .mp-form-box {
+    padding: 1.5rem;
+  }
+  .mp-content-wrapper {
+    padding: 1.5rem;
+  }
+}

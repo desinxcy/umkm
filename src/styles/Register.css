@@ -1,0 +1,397 @@
+/* src/styles/Register.css */
+.register-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #ffffff;
+}
+
+.register-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 4rem 1rem;
+}
+
+.register-heading-section {
+  text-align: center;
+  margin-bottom: 2.5rem;
+  width: 100%;
+}
+
+.register-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+  letter-spacing: -0.02em;
+}
+
+.register-subtitle {
+  color: var(--text-secondary);
+  font-size: 1rem;
+}
+
+.register-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 3rem;
+  width: 100%;
+  max-width: 550px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.04);
+}
+
+.register-box.large {
+  max-width: 750px;
+}
+
+/* Form Styles */
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.r-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.r-form-row {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.r-form-row .r-form-group {
+  flex: 1;
+}
+
+.r-form-group label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.r-form-group label span {
+  color: red;
+}
+
+.r-input, .r-select, .r-textarea {
+  width: 100%;
+  padding: 0.85rem 1.2rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 0.95rem;
+  background-color: var(--bg);
+  outline: none;
+  font-family: inherit;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.r-input:focus, .r-select:focus, .r-textarea:focus {
+  border-color: var(--primary);
+  background-color: var(--surface);
+}
+
+.r-textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.r-upload-btn {
+  border: 2px dashed var(--border);
+  border-radius: var(--radius);
+  padding: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  background-color: var(--surface);
+  color: var(--text-muted);
+  transition: all 0.2s;
+}
+
+.r-upload-btn:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+  background-color: rgba(37, 99, 235, 0.02);
+}
+
+.r-upload-text {
+  font-size: 0.95rem;
+  color: var(--text-primary);
+}
+.r-upload-text span {
+  color: var(--primary);
+  font-weight: 600;
+}
+.r-upload-subtext {
+  font-size: 0.8rem;
+}
+
+.r-submit-btn {
+  width: 100%;
+  padding: 0.95rem;
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  border-radius: var(--radius);
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: background-color 0.2s;
+}
+
+.r-submit-btn:hover {
+  background-color: var(--primary-dark);
+}
+
+.r-login-link {
+  text-align: center;
+  margin-top: 1.5rem;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.r-login-link a {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.register-back {
+  align-self: flex-start;
+  margin-left: max(5%, calc(50vw - 650px));
+  margin-bottom: 2rem;
+  margin-top: -1.5rem;
+}
+
+.register-back a {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+/* User Navbar Setup */
+.user-navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.25rem 5%;
+  border-bottom: 1px solid var(--border);
+  background-color: var(--surface);
+  height: var(--navbar-height, 70px);
+}
+
+.user-nav-left {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+}
+
+.user-brand-logo {
+  background-color: var(--primary);
+  padding: 0.5rem;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.user-nav-brand {
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--text-primary);
+}
+
+.user-nav-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.user-name {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+  line-height: 1.2;
+}
+
+.user-role {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.user-avatar {
+  width: 42px;
+  height: 42px;
+  background-color: #f1f5f9;
+  border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Success States */
+.success-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 600px;
+  margin: auto;
+}
+
+.success-icon-wrap {
+  position: relative;
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  background-color: #f1f5f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.success-icon-wrap.blue {
+  background-color: #eff6ff;
+  color: var(--primary);
+}
+
+.success-icon-wrap.gray {
+  background-color: #f1f5f9;
+  color: #3b82f6; /* Blue icon based on image */
+}
+
+.success-badge {
+  position: absolute;
+  bottom: 0;
+  right: -5px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.success-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+  letter-spacing: -0.01em;
+}
+
+.success-desc {
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin-bottom: 2.5rem;
+}
+
+.success-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.btn-outline {
+  padding: 0.85rem 1.5rem;
+  border: 1px solid var(--border);
+  background-color: transparent;
+  color: var(--text-primary);
+  border-radius: var(--radius);
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-outline:hover {
+  background-color: var(--bg);
+}
+
+.success-links {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 3.5rem;
+  border-top: 1px solid var(--border);
+  padding-top: 2rem;
+  width: 100%;
+  position: relative;
+}
+
+.success-links::before {
+  content: 'LANGKAH SELANJUTNYA';
+  position: absolute;
+  top: -10px;
+  background: var(--surface);
+  padding: 0 1rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  letter-spacing: 0.05em;
+}
+
+.s-link {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--primary);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: opacity 0.2s;
+}
+
+.s-link:hover {
+  opacity: 0.8;
+}
+
+.r-submit-btn {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media(max-width: 600px) {
+  .r-form-row {
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+  .register-box {
+    padding: 2rem 1.5rem;
+  }
+  .success-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+  .success-links {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+}

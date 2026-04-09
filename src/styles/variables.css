@@ -1,0 +1,55 @@
+/* ============================================
+   VARIABEL WARNA GLOBAL - RuangUsaha
+   Semua warna terpusat di sini agar konsisten
+   di seluruh komponen.
+   ============================================ */
+:root {
+  /* Warna Utama */
+  --primary: #2563eb;
+  --primary-dark: #1d4ed8;
+  --primary-light: #3b82f6;
+
+  /* Dark Mode */
+  --dark-bg: #1e293b;
+  --dark-card: #1e293b;
+  --dark-surface: #334155;
+  --dark-text: #f1f5f9;
+
+  /* Warna Netral */
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --border: #e2e8f0;
+  --text-primary: #1e293b;
+  --text-secondary: #64748b;
+  --text-muted: #94a3b8;
+
+  /* Status Badge */
+  --status-approved: #16a34a;
+  --status-approved-bg: #dcfce7;
+  --status-pending: #d97706;
+  --status-pending-bg: #fef3c7;
+  --status-rejected: #dc2626;
+  --status-rejected-bg: #fee2e2;
+
+  /* Font */
+  --font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 2rem;
+  --font-size-4xl: 2.5rem;
+
+  /* Spacing */
+  --radius: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.1);
+  --shadow-lg: 0 8px 32px rgba(0,0,0,0.12);
+
+  /* Navbar Height */
+  --navbar-height: 64px;
+  --sidebar-width: 240px;
+}
